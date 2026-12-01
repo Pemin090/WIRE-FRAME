@@ -1,0 +1,6 @@
+{
+  "name": "WireframeLab — Mobile App Wireframing Studio",
+  "description": "Early-stage mobile UX planning workspace for conducting user research, building personas, mapping user flows, designing low-fidelity wireframes, and documenting design thinking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
